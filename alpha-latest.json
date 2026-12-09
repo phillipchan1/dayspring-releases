@@ -1,11 +1,11 @@
 {
-  "version": "1.0.570",
-  "notes": "- 🎉 Bring your memories to life with short videos—a photo that moves.",
-  "pub_date": "2026-12-09T15:53:27Z",
+  "version": "1.0.571",
+  "notes": "- Dragging files now clears its highlight when you’re done, and lets you know when nothing was dropped.",
+  "pub_date": "2026-12-09T16:28:34Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaDJOZEVIeFVCWmlsREpFTGpGMGlnNW8xUm9qdUFsSVhseC9YWGhlM3F2ZlNONjdGZy92cVlTWmlBNlRhSlJtWFREQnRQc2YzYTYrVnlXVTd3RmVnWXl0d1JSb3BvYlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODMxOTUwCWZpbGU6RGF5c3ByaW5nIEFscGhhLmFwcC50YXIuZ3oKSE5HUTdjL0VFU3RMYWRtQnFXcFJib3pKdmpLZUtwYmlxRGVLNklNdWdWNytmWm92RmMxYURpbVlwV3dpZE9WeUpRa3NxcDBNTjVucE5qVFpxNWx4Q0E9PQo=",
-      "url": "https://github.com/phillipchan1/dayspring-releases/releases/download/alpha-v1.0.570/Dayspring.Alpha.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaDJOZEVIeFVCWnFLTzIwOStmRUdkS1JVdTQ4K1RBK0FjbnVoYnZIN2dBVHBOc0RLOC9NOUFlQlZWU3EybVRXTUZ6Q3c1c1R5T0k3eHUzelp0MXZmaGNrQU5aNm16Mnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODMzODUxCWZpbGU6RGF5c3ByaW5nIEFscGhhLmFwcC50YXIuZ3oKQ1Z4YmRYK0p6akZ0VWVGN3k0bXRoNERnVHBhVnM3OUZ4WkNqZDNoaU9nTHJpZTBWeXFjenF3Wnc0aTJCNXErcTlpU2o3TWlFVlRncmpzQ3N1UmovQVE9PQo=",
+      "url": "https://github.com/phillipchan1/dayspring-releases/releases/download/alpha-v1.0.571/Dayspring.Alpha.app.tar.gz"
     }
   }
 }
