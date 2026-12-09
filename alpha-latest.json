@@ -1,11 +1,11 @@
 {
-  "version": "1.0.569",
-  "notes": "✨ Minor improvements and behind-the-scenes fixes.",
-  "pub_date": "2026-11-27T16:33:14Z",
+  "version": "1.0.570",
+  "notes": "- 🎉 Bring your memories to life with short videos—a photo that moves.",
+  "pub_date": "2026-12-09T15:53:27Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaDJOZEVIeFVCWnZPWkJ2ZExjQ2dOT2xuZUszei9VQVFLM285Rzk5SXhGbUFFZVcwZDhKdW9hSlJybkVqSitCNmJRVEgzV0ovREN3RnVzbTN0OTNlZENUZEkxRzBPQ1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Nzk3MzU1CWZpbGU6RGF5c3ByaW5nIEFscGhhLmFwcC50YXIuZ3oKS24xT2I2YWd2UmpHS2pVWHVQNzJ5S2owQ3dxbEw4ZUdFWG1SVzBscDFWM1YzRERzbVBtZC94Vk9TMHlKYTZsU2szWWk2Y1VkMCtzUjFmSkluT3o0REE9PQo=",
-      "url": "https://github.com/phillipchan1/dayspring-releases/releases/download/alpha-v1.0.569/Dayspring.Alpha.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaDJOZEVIeFVCWmlsREpFTGpGMGlnNW8xUm9qdUFsSVhseC9YWGhlM3F2ZlNONjdGZy92cVlTWmlBNlRhSlJtWFREQnRQc2YzYTYrVnlXVTd3RmVnWXl0d1JSb3BvYlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODMxOTUwCWZpbGU6RGF5c3ByaW5nIEFscGhhLmFwcC50YXIuZ3oKSE5HUTdjL0VFU3RMYWRtQnFXcFJib3pKdmpLZUtwYmlxRGVLNklNdWdWNytmWm92RmMxYURpbVlwV3dpZE9WeUpRa3NxcDBNTjVucE5qVFpxNWx4Q0E9PQo=",
+      "url": "https://github.com/phillipchan1/dayspring-releases/releases/download/alpha-v1.0.570/Dayspring.Alpha.app.tar.gz"
     }
   }
 }
