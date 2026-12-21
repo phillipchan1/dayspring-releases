@@ -1,11 +1,11 @@
 {
-  "version": "1.0.571",
-  "notes": "- Dragging files now clears its highlight when you’re done, and lets you know when nothing was dropped.",
-  "pub_date": "2026-12-09T16:28:34Z",
+  "version": "1.0.572",
+  "notes": "- Your Mac window now follows your system’s light or dark appearance setting.",
+  "pub_date": "2026-12-21T06:43:51Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaDJOZEVIeFVCWnFLTzIwOStmRUdkS1JVdTQ4K1RBK0FjbnVoYnZIN2dBVHBOc0RLOC9NOUFlQlZWU3EybVRXTUZ6Q3c1c1R5T0k3eHUzelp0MXZmaGNrQU5aNm16Mnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODMzODUxCWZpbGU6RGF5c3ByaW5nIEFscGhhLmFwcC50YXIuZ3oKQ1Z4YmRYK0p6akZ0VWVGN3k0bXRoNERnVHBhVnM3OUZ4WkNqZDNoaU9nTHJpZTBWeXFjenF3Wnc0aTJCNXErcTlpU2o3TWlFVlRncmpzQ3N1UmovQVE9PQo=",
-      "url": "https://github.com/phillipchan1/dayspring-releases/releases/download/alpha-v1.0.571/Dayspring.Alpha.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaDJOZEVIeFVCWm5KbUE2WkZHZ2FBd1J5c0lXTjJ4blUwNUNHSTJ2c1VUYUdGc3hjZWhiOTRKZ2JieGtpSCtZYjc2Y2hnZkU0cnZ6V0lON0VkTjdsZVNzLzdzVzlQYVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM1NTc2CWZpbGU6RGF5c3ByaW5nIEFscGhhLmFwcC50YXIuZ3oKS3dNOXEySm5QMTk3Sms4NUVRZzFheVBPOVc5Y0MxandTTXNaQnZrUUxMWDhXclpJOFhuQ29ZZ0ZkZzk4ZVh6Ym10UHBZQ3FCOEx1Y2ZuQ0hWTnYxQ3c9PQo=",
+      "url": "https://github.com/phillipchan1/dayspring-releases/releases/download/alpha-v1.0.572/Dayspring.Alpha.app.tar.gz"
     }
   }
 }
