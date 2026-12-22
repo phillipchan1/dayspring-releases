@@ -1,11 +1,11 @@
 {
-  "version": "1.0.574",
-  "notes": "- Scripture chapter headings now refresh when they’ve changed.",
-  "pub_date": "2026-12-21T07:01:45Z",
+  "version": "1.0.575",
+  "notes": "- Writing feels smoother now, with the caret and command bar staying in view.\n- Rail hints close neatly after a tap.\n- The app’s layout adapts to the iPhone Duo, including its folded and side-by-side views.",
+  "pub_date": "2026-12-22T02:15:07Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaDJOZEVIeFVCWnVaemdORFZXZG5zR3RmbWxtM2VKbkJiSDhPSzJLNG9LNTM0NUpiWEUveDhXNEJUdWF5dmtHdG9xdnpCK3hGZENBMjNsRmNDVGIrR1B0VEhNYmprOFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM2NjUyCWZpbGU6RGF5c3ByaW5nIEFscGhhLmFwcC50YXIuZ3oKNU5yblhsTk4wbUUyNW9yWFlmL25YM05VbFM4MThXYmNrK01vT1lLaERyTjRLL3RGS1k0TSt5MkpFOWRRR2pHYlMxWGhPeWxoT01wT0RhVmNEcElRRHc9PQo=",
-      "url": "https://github.com/phillipchan1/dayspring-releases/releases/download/alpha-v1.0.574/Dayspring.Alpha.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaDJOZEVIeFVCWnN0eDdtKzZXRnRNcjBNS0g2eUVJaXRYOGE2R0hOT3JsUEtQR1lZY3VVS0wreHMxUVJVdXVkVDB1M0orQWNUNnRHYXdiVnlHdFRWaU82YWw5UDBsUmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA1OTM0CWZpbGU6RGF5c3ByaW5nIEFscGhhLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuNTc1CmZlZ1I2L3lOUFlZTHdIakd5Q2xjYmIvWkdKQklPdEg3V2ZTY0NzYnlNbCsxN2U1VTd3U0VjbUNqUHE2ekJ6dWJYa1VQZG9FNko5dHJyT3doSE45Q0R3PT0K",
+      "url": "https://github.com/phillipchan1/dayspring-releases/releases/download/alpha-v1.0.575/Dayspring.Alpha.app.tar.gz"
     }
   }
 }
