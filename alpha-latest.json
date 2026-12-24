@@ -1,11 +1,11 @@
 {
-  "version": "1.0.575",
-  "notes": "- Writing feels smoother now, with the caret and command bar staying in view.\n- Rail hints close neatly after a tap.\n- The app’s layout adapts to the iPhone Duo, including its folded and side-by-side views.",
-  "pub_date": "2026-12-22T02:15:07Z",
+  "version": "1.0.576",
+  "notes": "- Pages now opens up like a book on wider iPhones, giving your writing more room to breathe.",
+  "pub_date": "2026-12-24T20:16:05Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaDJOZEVIeFVCWnN0eDdtKzZXRnRNcjBNS0g2eUVJaXRYOGE2R0hOT3JsUEtQR1lZY3VVS0wreHMxUVJVdXVkVDB1M0orQWNUNnRHYXdiVnlHdFRWaU82YWw5UDBsUmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA1OTM0CWZpbGU6RGF5c3ByaW5nIEFscGhhLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuNTc1CmZlZ1I2L3lOUFlZTHdIakd5Q2xjYmIvWkdKQklPdEg3V2ZTY0NzYnlNbCsxN2U1VTd3U0VjbUNqUHE2ekJ6dWJYa1VQZG9FNko5dHJyT3doSE45Q0R3PT0K",
-      "url": "https://github.com/phillipchan1/dayspring-releases/releases/download/alpha-v1.0.575/Dayspring.Alpha.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaDJOZEVIeFVCWnJlSVc0RFRHOVI0SERoT0dDWnFJc0VQVWc0TThtWnhvUC9BaTdKNmdyRWswYWN0V2Nadm1BRjBwUXlYRnB4NzZYbnVjNmZwNTM5dkJRa1JRN00vUWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTQzNjcxCWZpbGU6RGF5c3ByaW5nIEFscGhhLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuNTc2CmxPQkp1aUlsUWhyQ2lTNWR2ekdRYUhObVk2THhsQ0JDejlNKytHM1NiVklicWxhbDZQRG03eXlRV013aS80endMODhhaldLTVUzc0o3NHVZR0xRRUJnPT0K",
+      "url": "https://github.com/phillipchan1/dayspring-releases/releases/download/alpha-v1.0.576/Dayspring.Alpha.app.tar.gz"
     }
   }
 }
